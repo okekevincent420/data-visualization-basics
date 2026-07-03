@@ -50,3 +50,6 @@ Run the cells top to bottom — the dataset load cell must run first, since ever
 - The box plot cells save their figures to disk as `Seaborn_boxplot.png` and `Matplotlib_boxplot.png` in the working directory.
 - The heatmap aggregates `total_bill` by `day` and `time` using `pivot_table(aggfunc='sum')`, since a plain `pivot()` fails on this data (multiple bills share the same day/time combination).
 - Matplotlib plots that don't call `plt.savefig()` are shown but not saved — add a `savefig()` call before `plt.show()` if you want to keep a copy.
+
+## Project Source
+Project inspired by [roadmap.sh](https://roadmap.sh/projects/data-visualization-tutorial)
